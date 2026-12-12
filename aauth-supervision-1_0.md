@@ -2,7 +2,7 @@
 title = "AAuth Supervision 1.0 – draft 00"
 abbrev = "AAuth-Supervision"
 ipr = "none"
-workgroup = "OpenID AAuth"
+workgroup = "AAuth"
 date = 2026-12-06T00:00:00Z
 keyword = ["agent", "supervision", "governance", "mission", "consent", "http", "identity"]
 category = "standard"
